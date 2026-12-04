@@ -89,7 +89,7 @@ export default function LessonView({ lesson }) {
       </div>
 
       {/* Visual Analogy Learning Card (Required by F4 step 2) */}
-      <section className="bg-gradient-to-br from-[#10243B] to-[#17324D] text-white rounded-2xl p-6 shadow-sm border border-[#299DCC]/30">
+      <section className="marble-glow text-white rounded-2xl p-6 border border-white/10">
         <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#299DCC] mb-2">
           <Sparkles className="w-4 h-4" aria-hidden="true" />
           Visual Learning Card

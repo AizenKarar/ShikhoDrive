@@ -30,7 +30,7 @@ export default function PricingPage() {
     <div className="min-h-screen flex flex-col bg-[#F4F7FA]">
       <Navbar />
 
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+      <main className="flex-1 max-w-[1480px] w-full mx-auto px-4 sm:px-8 lg:px-12 py-8 space-y-12">
         <SimulationBanner
           title="Pricing & Campus Licensing — Proposed Plans (Simulated Preview)"
           detail="All BDT amounts are launch test hypotheses. Checkout and payment gateways are simulated in this preview."
@@ -103,7 +103,7 @@ export default function PricingPage() {
         </section>
 
         {/* Simulated Campus / Teacher Portal Preview */}
-        <section className="bg-[#10243B] text-white rounded-3xl p-6 sm:p-8 space-y-6">
+        <section className="marble-glow text-white rounded-3xl p-6 sm:p-8 space-y-6 border border-white/10">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-[#299DCC]">

@@ -3,6 +3,7 @@ const nextConfig = {
   /* config options here */
   reactCompiler: true,
   experimental: {
+    cpus: 1,
     turbopackPluginRuntimeStrategy: "forceWorkerThreads",
   },
   turbopack: {

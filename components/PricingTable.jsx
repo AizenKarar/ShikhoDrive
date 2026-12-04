@@ -57,10 +57,10 @@ export default function PricingTable() {
           return (
             <div
               key={plan.id}
-              className={`rounded-2xl border p-6 flex flex-col justify-between transition-shadow ${
+              className={`rounded-2xl border p-6 flex flex-col justify-between transition-colors ${
                 plan.highlight
-                  ? "bg-[#10243B] text-white border-[#299DCC] shadow-lg"
-                  : "bg-white text-[#10243B] border-slate-200 shadow-xs"
+                  ? "bg-[#09090B] text-white border-[#299DCC]"
+                  : "bg-white text-[#09090B] border-zinc-200"
               }`}
             >
               <div className="space-y-4">

@@ -27,10 +27,10 @@ export default function LearnPage() {
   });
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F4F7FA]">
+    <div className="min-h-screen flex flex-col bg-[#FAFAFA]">
       <Navbar />
 
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+      <main className="flex-1 max-w-[1480px] w-full mx-auto px-4 sm:px-8 lg:px-12 py-8 space-y-8">
         <SimulationBanner
           title="Learn AI Curriculum Preview"
           detail="Browse tracks, filter by Bangla/English or level, and open interactive lessons with comprehension checks."
@@ -38,14 +38,14 @@ export default function LearnPage() {
 
         {/* Header */}
         <section className="space-y-2">
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#299DCC]">
+          <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#299DCC]">
             <BookOpen className="w-4 h-4" aria-hidden="true" />
             Curriculum Tracks
           </span>
-          <h1 className="text-3xl font-extrabold text-[#10243B]">
+          <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-[#09090B]">
             Learn AI by Building &amp; Evaluating Models
           </h1>
-          <p className="text-sm sm:text-base text-slate-600 max-w-2xl">
+          <p className="text-sm sm:text-base text-zinc-600 max-w-2xl">
             Every ShikhoDrive track pairs clear visual explanations in Bangla &amp; English with a guided experiment inside the AI Model Lab.
           </p>
         </section>
@@ -59,8 +59,8 @@ export default function LearnPage() {
               onClick={() => setLevelFilter(track.level)}
               className={`text-left rounded-2xl border p-5 transition-all ${
                 levelFilter === track.level
-                  ? "bg-[#10243B] text-white border-[#299DCC] shadow-md"
-                  : "bg-white text-[#10243B] border-slate-200 hover:border-[#299DCC]"
+                  ? "bg-[#09090B] text-white border-[#09090B]"
+                  : "bg-white text-[#09090B] border-zinc-200 hover:border-[#09090B]"
               }`}
             >
               <div className="flex items-center justify-between gap-2">
@@ -68,20 +68,20 @@ export default function LearnPage() {
                   className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
                     levelFilter === track.level
                       ? "bg-[#299DCC]/20 text-[#299DCC]"
-                      : "bg-sky-50 text-[#17324D]"
+                      : "bg-zinc-100 text-[#09090B]"
                   }`}
                 >
                   {track.level}
                 </span>
                 <span
                   className={`text-xs ${
-                    levelFilter === track.level ? "text-slate-300" : "text-slate-500"
+                    levelFilter === track.level ? "text-zinc-400" : "text-zinc-500"
                   }`}
                 >
                   {track.lessonCount} lessons • {track.estimatedTime}
                 </span>
               </div>
-              <h2 className="font-bold text-base mt-3">{track.title}</h2>
+              <h2 className="font-display font-bold text-base mt-3">{track.title}</h2>
               <p
                 className={`text-xs font-medium mt-0.5 ${
                   levelFilter === track.level ? "text-[#299DCC]" : "text-[#6F63C7]"
@@ -91,7 +91,7 @@ export default function LearnPage() {
               </p>
               <p
                 className={`text-xs mt-2 leading-relaxed ${
-                  levelFilter === track.level ? "text-slate-200" : "text-slate-600"
+                  levelFilter === track.level ? "text-zinc-300" : "text-zinc-600"
                 }`}
               >
                 {track.description}

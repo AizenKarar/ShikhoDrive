@@ -330,15 +330,15 @@ function ModelLabInner() {
 
         {/* Right Panel: Training Budget, Limits & Run Action */}
         <div className="xl:col-span-3 space-y-5">
-          <div className="bg-[#10243B] text-white rounded-2xl p-5 space-y-4 shadow-md">
+          <div className="bg-[#09090B] text-white rounded-2xl p-5 space-y-4 border border-white/10">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-[#299DCC]">
                 Training Budget &amp; Guardrails
               </span>
-              <h2 className="text-lg font-bold mt-0.5">Estimated Job Cost</h2>
+              <h2 className="font-display text-lg font-bold mt-0.5">Estimated Job Cost</h2>
             </div>
 
-            <div className="rounded-xl bg-[#17324D] p-4 space-y-2 text-sm">
+            <div className="rounded-xl bg-[#141418] border border-white/10 p-4 space-y-2 text-sm">
               <div className="flex items-center justify-between">
                 <span className="text-slate-300">Estimated Charge</span>
                 <span className="text-xl font-extrabold text-[#299DCC]">
@@ -367,7 +367,7 @@ function ModelLabInner() {
 
             <Link
               href={monitorHref}
-              className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-[#299DCC] hover:bg-[#1D7FA8] text-[#0B1929] font-bold text-sm transition-colors shadow-sm"
+              className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-[#299DCC] hover:bg-[#38B2E3] text-[#09090B] font-bold text-sm transition-colors"
             >
               <Play className="w-4 h-4" aria-hidden="true" />
               Run training demo

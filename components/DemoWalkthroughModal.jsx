@@ -21,10 +21,10 @@ export default function DemoWalkthroughModal() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-white/25 bg-white/10 hover:bg-white/15 text-white text-sm font-semibold transition-colors"
+        className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 text-white text-sm font-semibold transition-colors"
       >
         <PlayCircle className="w-4 h-4 text-[#299DCC]" aria-hidden="true" />
-        2-Minute Judge Demo Flow
+        2-Minute Walkthrough
       </button>
 
       {open && (

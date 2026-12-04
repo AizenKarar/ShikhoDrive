@@ -5,8 +5,8 @@ import { formatBDT } from "@/lib/formatters";
 
 export default function ProjectCard({ project }) {
   return (
-    <article className="bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition-shadow overflow-hidden flex flex-col">
-      <div className="bg-[#10243B] p-3">
+    <article className="bg-white rounded-2xl border border-zinc-200 hover:border-[#09090B] transition-colors overflow-hidden flex flex-col">
+      <div className="bg-[#09090B] p-3">
         <Image
           src={project.image}
           alt={project.title}
@@ -54,7 +54,7 @@ export default function ProjectCard({ project }) {
 
           <Link
             href={`/worklab/${project.slug}`}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#10243B] hover:bg-[#17324D] text-white text-xs sm:text-sm font-semibold transition-colors shrink-0"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#09090B] hover:bg-zinc-800 text-white text-xs sm:text-sm font-semibold transition-colors shrink-0"
           >
             View Build Guide
             <ArrowRight className="w-4 h-4" aria-hidden="true" />

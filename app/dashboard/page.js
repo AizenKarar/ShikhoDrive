@@ -81,7 +81,7 @@ export default function DashboardPage() {
           </Link>
         </div>
 
-        <div className="bg-gradient-to-br from-[#10243B] to-[#17324D] text-white rounded-2xl p-5 space-y-2">
+        <div className="bg-[#09090B] text-white rounded-2xl p-5 space-y-2 border border-white/10">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-[#299DCC]">Recommended Next</span>
             <Cpu className="w-4 h-4 text-[#299DCC]" aria-hidden="true" />
@@ -118,7 +118,7 @@ export default function DashboardPage() {
         <div className="flex flex-wrap gap-3 shrink-0">
           <Link
             href="/lab"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#299DCC] hover:bg-[#1D7FA8] text-[#0B1929] text-sm font-bold transition-colors"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#299DCC] hover:bg-[#38B2E3] text-[#09090B] text-sm font-bold transition-colors"
           >
             <FlaskConical className="w-4 h-4" aria-hidden="true" />
             Open Image Classifier in Lab

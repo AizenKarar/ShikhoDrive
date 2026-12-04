@@ -21,32 +21,28 @@ const APP_SIDEBAR_LINKS = [
   { href: "/learn", label: "Learn AI", icon: BookOpen },
   { href: "/lab", label: "AI Model Lab", icon: FlaskConical },
   { href: "/lab/monitor", label: "Training Monitor", icon: Activity },
-  { href: "/evaluation", label: "Evaluation & Analyzer", icon: BarChart3 },
-  { href: "/tutor", label: "AI Tutor Preview", icon: MessageSquareText },
-  { href: "/worklab", label: "Project WorkLab", icon: Cpu },
-  { href: "/pricing", label: "Plans & Campus", icon: Tag },
+  { href: "/evaluation", label: "Evaluation", icon: BarChart3 },
+  { href: "/tutor", label: "AI Tutor", icon: MessageSquareText },
+  { href: "/worklab", label: "WorkLab", icon: Cpu },
+  { href: "/pricing", label: "Pricing", icon: Tag },
 ];
 
-export default function AppShell({ children, bannerTitle, bannerDetail }) {
+export default function AppShell({ children, bannerTitle, bannerDetail, variant }) {
   const pathname = usePathname();
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F4F7FA]">
+    <div className="min-h-screen flex flex-col bg-[#FAFAFA]">
       <Navbar />
-      <div className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div className="flex-1 max-w-[1480px] w-full mx-auto px-4 sm:px-8 lg:px-12 py-6">
         <div className="flex flex-col lg:flex-row gap-6">
-          {/* Desktop-first sidebar */}
-          <aside
-            className="lg:w-64 shrink-0"
-            aria-label="Workspace navigation"
-          >
-            <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-3 lg:sticky lg:top-24">
-              <div className="px-3 py-2.5 mb-2 rounded-xl bg-[#10243B] text-white">
-                <p className="text-[11px] uppercase tracking-wider text-[#299DCC] font-semibold">
+          <aside className="lg:w-60 shrink-0" aria-label="Workspace navigation">
+            <div className="bg-white rounded-2xl border border-zinc-200 p-3 lg:sticky lg:top-22">
+              <div className="px-3.5 py-3 mb-2 rounded-xl bg-[#09090B] text-white">
+                <p className="text-[10px] uppercase tracking-[0.14em] text-[#299DCC] font-semibold">
                   Learner Workspace
                 </p>
-                <p className="text-sm font-semibold mt-0.5">Rafiq Hasan (CSE)</p>
-                <p className="text-xs text-slate-300 mt-0.5">24 / 30 credits</p>
+                <p className="font-display text-sm font-bold mt-1">Rafiq Hasan (CSE)</p>
+                <p className="text-xs text-zinc-400 mt-0.5 font-mono">24 / 30 credits</p>
               </div>
 
               <nav className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-1 gap-1">
@@ -60,15 +56,15 @@ export default function AppShell({ children, bannerTitle, bannerDetail }) {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className={`flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium transition-colors ${
+                      className={`flex items-center gap-2.5 px-3 py-2 rounded-xl text-[13px] font-medium transition-colors ${
                         active
-                          ? "bg-[#17324D] text-white shadow-xs"
-                          : "text-slate-700 hover:bg-slate-100 hover:text-[#10243B]"
+                          ? "bg-[#09090B] text-white font-semibold"
+                          : "text-zinc-600 hover:bg-zinc-100 hover:text-[#09090B]"
                       }`}
                     >
                       <Icon
                         className={`w-4 h-4 shrink-0 ${
-                          active ? "text-[#299DCC]" : "text-slate-500"
+                          active ? "text-[#299DCC]" : "text-zinc-400"
                         }`}
                         aria-hidden="true"
                       />
@@ -78,17 +74,16 @@ export default function AppShell({ children, bannerTitle, bannerDetail }) {
                 })}
               </nav>
 
-              <div className="hidden lg:block mt-4 pt-3 border-t border-slate-100 px-2">
-                <p className="text-[11px] text-slate-500 leading-relaxed">
-                  Guardrails active: approved model templates only, no unrestricted GPU shells.
+              <div className="hidden lg:block mt-4 pt-3 border-t border-zinc-100 px-2">
+                <p className="text-[11px] text-zinc-500 leading-relaxed">
+                  Bounded templates only — no unrestricted GPU shells.
                 </p>
               </div>
             </div>
           </aside>
 
-          {/* Main content area */}
           <main className="flex-1 min-w-0 space-y-6">
-            <SimulationBanner title={bannerTitle} detail={bannerDetail} />
+            <SimulationBanner title={bannerTitle} detail={bannerDetail} variant={variant} />
             {children}
           </main>
         </div>

@@ -106,7 +106,7 @@ function EvaluationInner() {
       </section>
 
       {/* Evidence-Based Model Analyzer */}
-      <section className="bg-gradient-to-br from-[#10243B] to-[#17324D] text-white rounded-2xl p-6 space-y-4 border border-[#299DCC]/30">
+      <section className="marble-glow text-white rounded-2xl p-6 space-y-4 border border-white/10">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#299DCC]">
             <Sparkles className="w-4 h-4" aria-hidden="true" />

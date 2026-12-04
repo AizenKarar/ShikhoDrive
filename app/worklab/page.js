@@ -19,10 +19,10 @@ export default function WorkLabPage() {
       : WORKLAB_PROJECTS.filter((p) => p.category === category);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F4F7FA]">
+    <div className="min-h-screen flex flex-col bg-[#FAFAFA]">
       <Navbar />
 
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+      <main className="flex-1 max-w-[1480px] w-full mx-auto px-4 sm:px-8 lg:px-12 py-8 space-y-8">
         <SimulationBanner
           title="Project WorkLab — Detailed Step-by-Step Build Guides"
           detail="Follow complete hardware & AI engineering instructions using your own parts, or optionally explore compatible kit bundles."

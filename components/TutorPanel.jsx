@@ -101,8 +101,8 @@ export default function TutorPanel() {
       </div>
 
       {/* Chat preview frame */}
-      <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
-        <div className="bg-[#10243B] text-white px-5 py-3 flex items-center justify-between gap-2">
+      <div className="bg-white rounded-2xl border border-zinc-200 overflow-hidden">
+        <div className="bg-[#09090B] text-white px-5 py-3.5 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 text-sm font-semibold">
             <MessageSquareText className="w-4 h-4 text-[#299DCC]" aria-hidden="true" />
             <span>{currentContext.label}</span>
