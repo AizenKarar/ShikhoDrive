@@ -1,0 +1,24 @@
+<svg width="480" height="300" viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="300" rx="18" fill="#10243B"/>
+  <rect x="20" y="20" width="440" height="260" rx="12" fill="#17324D"/>
+  <!-- Track line -->
+  <path d="M50 232C140 232 180 198 250 198C320 198 360 232 430 232" stroke="#299DCC" stroke-width="4" stroke-dasharray="10 8"/>
+  <!-- Car chassis -->
+  <rect x="148" y="130" width="184" height="58" rx="14" fill="#299DCC"/>
+  <rect x="172" y="102" width="116" height="34" rx="10" fill="#6F63C7"/>
+  <!-- Camera sensor mast -->
+  <rect x="286" y="74" width="14" height="34" rx="4" fill="#F4F7FA"/>
+  <circle cx="293" cy="70" r="14" fill="#10243B" stroke="#299DCC" stroke-width="3"/>
+  <circle cx="293" cy="70" r="5" fill="#34D399"/>
+  <!-- ESP32 module -->
+  <rect x="188" y="110" width="46" height="20" rx="4" fill="#10243B"/>
+  <circle cx="198" cy="120" r="3" fill="#34D399"/>
+  <!-- Wheels -->
+  <circle cx="184" cy="192" r="22" fill="#0B1929" stroke="#F4F7FA" stroke-width="4"/>
+  <circle cx="184" cy="192" r="8" fill="#299DCC"/>
+  <circle cx="296" cy="192" r="22" fill="#0B1929" stroke="#F4F7FA" stroke-width="4"/>
+  <circle cx="296" cy="192" r="8" fill="#299DCC"/>
+  <!-- Safety badge -->
+  <rect x="38" y="36" width="168" height="28" rx="14" fill="#10243B" stroke="#34D399" stroke-opacity="0.6"/>
+  <text x="122" y="54" text-anchor="middle" fill="#34D399" font-family="sans-serif" font-size="11" font-weight="600">LOCAL MODEL EXPORT + E-STOP</text>
+</svg>

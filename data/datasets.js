@@ -1,0 +1,102 @@
+// Hardcoded mock curated datasets for Model Lab (Stage 1 prototype)
+
+export const DATASETS = [
+  {
+    id: "waste-sorting-campus",
+    name: "Campus Waste Sorting (Curated Starter)",
+    nameBn: "ক্যাম্পাস বর্জ্য শ্রেণিবিন্যাস (স্টার্টার)",
+    taskType: "Image Classification",
+    source: "Curated Public Sample",
+    totalImages: 360,
+    imageCount: 360,
+    sizeMB: 28,
+    resolution: "224 × 224 JPG",
+    qualityScore: 92,
+    balanceStatus: "Balanced",
+    classes: [
+      { name: "Plastic Bottle", count: 124, color: "#299DCC", icon: "bottle" },
+      { name: "Organic Waste", count: 120, color: "#10B981", icon: "leaf" },
+      { name: "Paper Cup", count: 116, color: "#6F63C7", icon: "cup" },
+    ],
+    checks: [
+      { label: "MIME & Format Validation (JPG/PNG)", status: "pass", detail: "360/360 valid RGB images" },
+      { label: "Class Balance Check", status: "pass", detail: "Max/min ratio 1.07x (healthy)" },
+      { label: "Duplicate & Leakage Check", status: "pass", detail: "0 near-duplicates across split" },
+      { label: "Privacy / Face Filter", status: "pass", detail: "No identifiable faces detected" },
+    ],
+    sampleTiles: [
+      { label: "Plastic Bottle #014", classTag: "Plastic Bottle", tint: "bg-sky-100 text-sky-900 border-sky-200" },
+      { label: "Organic Peel #082", classTag: "Organic Waste", tint: "bg-emerald-100 text-emerald-900 border-emerald-200" },
+      { label: "Paper Cup #039", classTag: "Paper Cup", tint: "bg-indigo-100 text-indigo-900 border-indigo-200" },
+      { label: "Clear Bottle #105", classTag: "Plastic Bottle", tint: "bg-sky-100 text-sky-900 border-sky-200" },
+    ],
+    coachNote:
+      "Strong starter dataset. Note: clear plastic bottles and white paper cups share bright reflections under fluorescent lab lighting—watch that pair in your confusion matrix.",
+  },
+  {
+    id: "bangla-road-signs-starter",
+    name: "Dhaka Campus Road Signs (v1 Unbalanced)",
+    nameBn: "ক্যাম্পাস রোড সাইন (ভার্শন ১ - অসামঞ্জস্যপূর্ণ)",
+    taskType: "Image Classification",
+    source: "Curated Demo Dataset",
+    totalImages: 245,
+    imageCount: 245,
+    sizeMB: 19,
+    resolution: "224 × 224 JPG",
+    qualityScore: 74,
+    balanceStatus: "Imbalance Warning",
+    classes: [
+      { name: "Stop Sign", count: 110, color: "#EF4444", icon: "octagon" },
+      { name: "Speed Bump", count: 95, color: "#F59E0B", icon: "triangle" },
+      { name: "Pedestrian Crossing", count: 40, color: "#299DCC", icon: "walk" },
+    ],
+    checks: [
+      { label: "MIME & Format Validation (JPG/PNG)", status: "pass", detail: "245/245 valid JPG files" },
+      { label: "Class Balance Check", status: "warn", detail: "Pedestrian Crossing has only 40 images (2.75x skew)" },
+      { label: "Duplicate & Leakage Check", status: "pass", detail: "No train/val overlap" },
+      { label: "Privacy / Face Filter", status: "pass", detail: "License plates & faces cropped" },
+    ],
+    sampleTiles: [
+      { label: "Stop Gate #004", classTag: "Stop Sign", tint: "bg-rose-100 text-rose-900 border-rose-200" },
+      { label: "Bump Ahead #051", classTag: "Speed Bump", tint: "bg-amber-100 text-amber-900 border-amber-200" },
+      { label: "Zebra Path #012", classTag: "Pedestrian Crossing", tint: "bg-sky-100 text-sky-900 border-sky-200" },
+      { label: "Stop Gate #089", classTag: "Stop Sign", tint: "bg-rose-100 text-rose-900 border-rose-200" },
+    ],
+    coachNote:
+      "Dataset Coach Warning: 'Pedestrian Crossing' has 40 images compared to 110 Stop Signs. Enable augmentation or inspect v2 balanced dataset after your first run.",
+  },
+  {
+    id: "bangla-digits-mini",
+    name: "Bangla Handwritten Digits (Mini 0–4)",
+    nameBn: "বাংলা হাতে লেখা সংখ্যা (০–৪ মিনি)",
+    taskType: "Image Classification",
+    source: "Curated Academic Subset",
+    totalImages: 500,
+    imageCount: 500,
+    sizeMB: 14,
+    resolution: "128 × 128 PNG",
+    qualityScore: 95,
+    balanceStatus: "Balanced",
+    classes: [
+      { name: "০ (Zero)", count: 100, color: "#299DCC" },
+      { name: "১ (One)", count: 100, color: "#6F63C7" },
+      { name: "২ (Two)", count: 100, color: "#10B981" },
+      { name: "৩ (Three)", count: 100, color: "#F59E0B" },
+      { name: "৪ (Four)", count: 100, color: "#EC4899" },
+    ],
+    checks: [
+      { label: "MIME & Format Validation (JPG/PNG)", status: "pass", detail: "500/500 clean PNG images" },
+      { label: "Class Balance Check", status: "pass", detail: "Exact 100 samples per digit" },
+      { label: "Duplicate & Leakage Check", status: "pass", detail: "Writer-disjoint split verified" },
+      { label: "Privacy / Face Filter", status: "pass", detail: "Handwritten glyphs only" },
+    ],
+    sampleTiles: [
+      { label: "Digit ০ #022", classTag: "০ (Zero)", tint: "bg-sky-100 text-sky-900 border-sky-200" },
+      { label: "Digit ১ #048", classTag: "১ (One)", tint: "bg-indigo-100 text-indigo-900 border-indigo-200" },
+      { label: "Digit ৩ #071", classTag: "৩ (Three)", tint: "bg-amber-100 text-amber-900 border-amber-200" },
+      { label: "Digit ৪ #093", classTag: "৪ (Four)", tint: "bg-pink-100 text-pink-900 border-pink-200" },
+    ],
+    coachNote:
+      "Writer-disjoint validation split ensures the model is tested on handwriting styles it has never seen before.",
+  },
+];
