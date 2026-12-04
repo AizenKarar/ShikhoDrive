@@ -59,8 +59,8 @@ export default function PricingTable() {
               key={plan.id}
               className={`rounded-2xl border p-6 flex flex-col justify-between transition-colors ${
                 plan.highlight
-                  ? "bg-[#09090B] text-white border-[#299DCC]"
-                  : "bg-white text-[#09090B] border-zinc-200"
+                  ? "bg-gradient-to-br from-[#F0F9FF] via-white to-[#EEF2FF] text-[#10243B] border-[#0284C7] ring-2 ring-sky-200 shadow-md"
+                  : "bg-white text-[#10243B] border-sky-100"
               }`}
             >
               <div className="space-y-4">
@@ -68,7 +68,7 @@ export default function PricingTable() {
                   <span
                     className={`text-xs font-semibold px-2.5 py-0.5 rounded-full ${
                       plan.highlight
-                        ? "bg-[#299DCC]/20 text-[#299DCC] border border-[#299DCC]/40"
+                        ? "bg-[#0284C7] text-white"
                         : "bg-slate-100 text-slate-700"
                     }`}
                   >
@@ -78,26 +78,26 @@ export default function PricingTable() {
 
                 <div>
                   <h3 className="text-lg font-bold">{plan.name}</h3>
-                  <p className={`text-xs ${plan.highlight ? "text-[#299DCC]" : "text-[#6F63C7]"}`}>
+                  <p className={`text-xs ${plan.highlight ? "text-[#0284C7] font-medium" : "text-[#6F63C7]"}`}>
                     {plan.nameBn}
                   </p>
                 </div>
 
                 <div className="flex items-baseline gap-1.5">
                   <span className="text-3xl font-extrabold">{formatBDT(price)}</span>
-                  <span className={`text-xs ${plan.highlight ? "text-slate-300" : "text-slate-500"}`}>
+                  <span className="text-xs text-slate-500">
                     {price === 0 ? "forever demo" : billing === "monthly" ? "/ month (proposed)" : "/ year (proposed)"}
                   </span>
                 </div>
 
-                <p className={`text-sm ${plan.highlight ? "text-slate-200" : "text-slate-600"}`}>
+                <p className="text-sm text-slate-600">
                   {plan.description}
                 </p>
 
                 <div
                   className={`rounded-xl px-3 py-2 text-xs font-semibold flex items-center gap-1.5 ${
                     plan.highlight
-                      ? "bg-[#17324D] text-[#299DCC]"
+                      ? "bg-sky-100/80 text-[#0369A1]"
                       : "bg-sky-50 text-[#17324D]"
                   }`}
                 >
@@ -110,22 +110,22 @@ export default function PricingTable() {
                     <li key={lim} className="flex items-start gap-2">
                       <CheckCircle2
                         className={`w-4 h-4 shrink-0 mt-0.5 ${
-                          plan.highlight ? "text-[#299DCC]" : "text-emerald-600"
+                          plan.highlight ? "text-[#0284C7]" : "text-emerald-600"
                         }`}
                         aria-hidden="true"
                       />
-                      <span className={plan.highlight ? "text-slate-200" : "text-slate-700"}>{lim}</span>
+                      <span className="text-slate-700">{lim}</span>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-white/10">
+              <div className="mt-6 pt-4 border-t border-slate-100">
                 <Link
                   href={plan.ctaHref}
                   className={`w-full inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-sm font-semibold transition-colors ${
                     plan.highlight
-                      ? "bg-[#299DCC] hover:bg-[#1D7FA8] text-[#0B1929]"
+                      ? "bg-[#0284C7] hover:bg-[#0369A1] text-white"
                       : "bg-[#10243B] hover:bg-[#17324D] text-white"
                   }`}
                 >

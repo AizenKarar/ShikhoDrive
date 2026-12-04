@@ -81,20 +81,20 @@ export default function DashboardPage() {
           </Link>
         </div>
 
-        <div className="bg-[#09090B] text-white rounded-2xl p-5 space-y-2 border border-white/10">
+        <div className="bg-gradient-to-br from-[#EEF6FF] via-white to-[#F3F0FF] text-[#10243B] rounded-2xl p-5 space-y-2 border border-sky-200">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-semibold text-[#299DCC]">Recommended Next</span>
-            <Cpu className="w-4 h-4 text-[#299DCC]" aria-hidden="true" />
+            <span className="text-xs font-semibold text-[#0284C7]">Recommended Next</span>
+            <Cpu className="w-4 h-4 text-[#0284C7]" aria-hidden="true" />
           </div>
           <p className="text-base font-bold leading-snug">
             AI Smart Car Kit &amp; Road Sign Classifier
           </p>
-          <p className="text-xs text-slate-300">
+          <p className="text-xs text-slate-600">
             Bridge your vision classifier into a safe local-inference robotics build.
           </p>
           <Link
             href="/worklab/ai-smart-car"
-            className="inline-flex items-center gap-1 text-xs font-semibold text-[#299DCC] hover:underline pt-1"
+            className="inline-flex items-center gap-1 text-xs font-semibold text-[#0284C7] hover:underline pt-1"
           >
             View Kit &amp; BOM <ArrowRight className="w-3.5 h-3.5" />
           </Link>
@@ -118,7 +118,7 @@ export default function DashboardPage() {
         <div className="flex flex-wrap gap-3 shrink-0">
           <Link
             href="/lab"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#299DCC] hover:bg-[#38B2E3] text-[#09090B] text-sm font-bold transition-colors"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#0284C7] hover:bg-[#0369A1] text-white text-sm font-bold transition-colors shadow-xs"
           >
             <FlaskConical className="w-4 h-4" aria-hidden="true" />
             Open Image Classifier in Lab

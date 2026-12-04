@@ -1,13 +1,15 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #FAFAFA;
-  --foreground: #09090B;
+  --background: #FFFFFF;
+  --foreground: #091526;
   --surface: #FFFFFF;
-  --obsidian: #09090B;
-  --obsidian-soft: #141418;
+  --navy: #091526;
+  --sky-accent: #0284C7;
   --cyan-500: #299DCC;
-  --violet-500: #6F63C7;
+  --violet-500: #4F46E5;
 }
 
 @theme inline {
@@ -23,9 +25,14 @@ html {
 }
 
 body {
-  background-color: #FAFAFA;
-  color: #09090B;
+  background-color: #FFFFFF;
+  color: #091526;
   font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+html.dark body {
+  background-color: #070B14;
+  color: #F8FAFC;
 }
 
 h1, h2, h3, .font-display {
@@ -33,11 +40,133 @@ h1, h2, h3, .font-display {
   letter-spacing: -0.025em;
 }
 
-/* Subtle Marble-inspired ambient glow for dark hero surfaces */
+/* Bright, high-contrast EdTech canvas in normal mode */
 .marble-glow {
   background:
-    radial-gradient(60% 50% at 50% 0%, rgba(41, 157, 204, 0.16) 0%, rgba(111, 99, 199, 0.08) 45%, rgba(9, 9, 11, 0) 100%),
-    #09090B;
+    radial-gradient(60% 55% at 15% 0%, rgba(14, 165, 233, 0.14) 0%, rgba(14, 165, 233, 0) 65%),
+    radial-gradient(55% 50% at 88% 8%, rgba(79, 70, 229, 0.11) 0%, rgba(79, 70, 229, 0) 65%),
+    linear-gradient(180deg, #F0F7FF 0%, #F7FAFF 55%, #FFFFFF 100%);
+}
+
+html.dark .marble-glow {
+  background:
+    radial-gradient(60% 55% at 18% 0%, rgba(14, 165, 233, 0.18) 0%, rgba(14, 165, 233, 0) 62%),
+    radial-gradient(55% 50% at 85% 10%, rgba(99, 102, 241, 0.16) 0%, rgba(99, 102, 241, 0) 62%),
+    linear-gradient(180deg, #0B1221 0%, #0E172B 55%, #070B14 100%);
+}
+
+/* Automatic high-contrast dark mode fallbacks for subpages (overridable by dark:* utilities) */
+@layer components {
+  html.dark .bg-white {
+    background-color: #0F172A;
+  }
+  html.dark .bg-\[\#F6FAFF\],
+  html.dark .bg-\[\#F4F7FA\],
+  html.dark .bg-\[\#F8FBFF\],
+  html.dark .bg-\[\#FAFAFA\],
+  html.dark .bg-\[\#EEF5FF\] {
+    background-color: #0B1220;
+  }
+  html.dark .bg-slate-50,
+  html.dark .bg-slate-100,
+  html.dark .bg-zinc-50,
+  html.dark .bg-zinc-100 {
+    background-color: #162136;
+  }
+  html.dark .bg-sky-50,
+  html.dark .bg-sky-50\/70,
+  html.dark .bg-sky-50\/75,
+  html.dark .bg-sky-50\/80,
+  html.dark .bg-sky-100,
+  html.dark .bg-sky-100\/80 {
+    background-color: rgba(14, 165, 233, 0.15);
+  }
+  html.dark .bg-indigo-50,
+  html.dark .bg-indigo-50\/70,
+  html.dark .bg-indigo-50\/80,
+  html.dark .bg-indigo-100 {
+    background-color: rgba(99, 102, 241, 0.18);
+  }
+  html.dark .bg-emerald-50,
+  html.dark .bg-emerald-50\/75,
+  html.dark .bg-emerald-50\/40,
+  html.dark .bg-emerald-100 {
+    background-color: rgba(16, 185, 129, 0.16);
+  }
+  html.dark .bg-amber-50,
+  html.dark .bg-amber-50\/80,
+  html.dark .bg-amber-100 {
+    background-color: rgba(245, 158, 11, 0.16);
+  }
+  html.dark .bg-rose-50,
+  html.dark .bg-rose-50\/60,
+  html.dark .bg-rose-50\/40 {
+    background-color: rgba(244, 63, 94, 0.16);
+  }
+  html.dark .border-slate-100,
+  html.dark .border-slate-200,
+  html.dark .border-slate-300,
+  html.dark .border-zinc-100,
+  html.dark .border-zinc-200,
+  html.dark .border-sky-100,
+  html.dark .border-sky-200 {
+    border-color: #24324B;
+  }
+  html.dark .border-indigo-200 {
+    border-color: rgba(129, 140, 248, 0.35);
+  }
+  html.dark .border-emerald-200 {
+    border-color: rgba(52, 211, 153, 0.35);
+  }
+  html.dark .border-amber-200,
+  html.dark .border-amber-300 {
+    border-color: rgba(251, 191, 36, 0.35);
+  }
+  html.dark .border-rose-200 {
+    border-color: rgba(251, 113, 133, 0.35);
+  }
+  html.dark .text-\[\#10243B\],
+  html.dark .text-\[\#09090B\],
+  html.dark .text-\[\#091526\],
+  html.dark .text-\[\#17324D\],
+  html.dark .text-slate-900,
+  html.dark .text-slate-800 {
+    color: #F8FAFC;
+  }
+  html.dark .text-slate-700,
+  html.dark .text-slate-600,
+  html.dark .text-zinc-600,
+  html.dark .text-zinc-700 {
+    color: #CBD5E1;
+  }
+  html.dark .text-slate-500,
+  html.dark .text-slate-400,
+  html.dark .text-zinc-500,
+  html.dark .text-zinc-400 {
+    color: #94A3B8;
+  }
+  html.dark .text-\[\#0369A1\],
+  html.dark .text-\[\#0284C7\] {
+    color: #38BDF8;
+  }
+  html.dark .text-\[\#4F46E5\],
+  html.dark .text-\[\#6F63C7\] {
+    color: #A5B4FC;
+  }
+  html.dark .text-emerald-700,
+  html.dark .text-emerald-800 {
+    color: #34D399;
+  }
+  html.dark .text-amber-700,
+  html.dark .text-amber-800,
+  html.dark .text-amber-900,
+  html.dark .text-amber-950 {
+    color: #FCD34D;
+  }
+  html.dark .text-rose-700,
+  html.dark .text-rose-800 {
+    color: #FDA4AF;
+  }
 }
 
 /* Infinite smooth partner marquee */
@@ -68,6 +197,6 @@ h1, h2, h3, .font-display {
 
 /* Accessible focus outlines */
 :focus-visible {
-  outline: 2px solid #299DCC;
+  outline: 2px solid #0284C7;
   outline-offset: 2px;
 }

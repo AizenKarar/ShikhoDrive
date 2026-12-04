@@ -21,9 +21,9 @@ export default function DemoWalkthroughModal() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 text-white text-sm font-semibold transition-colors"
+        className="inline-flex items-center gap-2 px-5 py-3 rounded-full border-2 border-slate-300 bg-white hover:bg-slate-50 text-[#091526] dark:border-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-100 text-sm font-bold transition-colors shadow-xs"
       >
-        <PlayCircle className="w-4 h-4 text-[#299DCC]" aria-hidden="true" />
+        <PlayCircle className="w-4 h-4 text-[#0284C7] dark:text-sky-400" aria-hidden="true" />
         2-Minute Walkthrough
       </button>
 

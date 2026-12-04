@@ -102,12 +102,12 @@ export default function TutorPanel() {
 
       {/* Chat preview frame */}
       <div className="bg-white rounded-2xl border border-zinc-200 overflow-hidden">
-        <div className="bg-[#09090B] text-white px-5 py-3.5 flex items-center justify-between gap-2">
+        <div className="bg-gradient-to-r from-[#0284C7] to-[#6F63C7] text-white px-5 py-3.5 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 text-sm font-semibold">
-            <MessageSquareText className="w-4 h-4 text-[#299DCC]" aria-hidden="true" />
+            <MessageSquareText className="w-4 h-4 text-sky-100" aria-hidden="true" />
             <span>{currentContext.label}</span>
           </div>
-          <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-[#6F63C7]/30 border border-[#6F63C7] text-indigo-100">
+          <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-white/15 border border-white/25 text-white font-medium">
             Simulated Preview
           </span>
         </div>

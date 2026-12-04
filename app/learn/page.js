@@ -42,10 +42,10 @@ export default function LearnPage() {
             <BookOpen className="w-4 h-4" aria-hidden="true" />
             Curriculum Tracks
           </span>
-          <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-[#09090B]">
+          <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-[#10243B]">
             Learn AI by Building &amp; Evaluating Models
           </h1>
-          <p className="text-sm sm:text-base text-zinc-600 max-w-2xl">
+          <p className="text-sm sm:text-base text-slate-600 max-w-2xl">
             Every ShikhoDrive track pairs clear visual explanations in Bangla &amp; English with a guided experiment inside the AI Model Lab.
           </p>
         </section>
@@ -59,23 +59,23 @@ export default function LearnPage() {
               onClick={() => setLevelFilter(track.level)}
               className={`text-left rounded-2xl border p-5 transition-all ${
                 levelFilter === track.level
-                  ? "bg-[#09090B] text-white border-[#09090B]"
-                  : "bg-white text-[#09090B] border-zinc-200 hover:border-[#09090B]"
+                  ? "bg-gradient-to-br from-[#0284C7] to-[#4F46E5] text-white border-[#0284C7] shadow-md shadow-sky-500/15"
+                  : "bg-white text-[#10243B] border-sky-100 hover:border-[#0284C7]"
               }`}
             >
               <div className="flex items-center justify-between gap-2">
                 <span
                   className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
                     levelFilter === track.level
-                      ? "bg-[#299DCC]/20 text-[#299DCC]"
-                      : "bg-zinc-100 text-[#09090B]"
+                      ? "bg-white/20 text-white"
+                      : "bg-sky-50 text-[#0284C7]"
                   }`}
                 >
                   {track.level}
                 </span>
                 <span
                   className={`text-xs ${
-                    levelFilter === track.level ? "text-zinc-400" : "text-zinc-500"
+                    levelFilter === track.level ? "text-sky-100" : "text-slate-500"
                   }`}
                 >
                   {track.lessonCount} lessons • {track.estimatedTime}

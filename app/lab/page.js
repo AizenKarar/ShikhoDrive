@@ -330,36 +330,36 @@ function ModelLabInner() {
 
         {/* Right Panel: Training Budget, Limits & Run Action */}
         <div className="xl:col-span-3 space-y-5">
-          <div className="bg-[#09090B] text-white rounded-2xl p-5 space-y-4 border border-white/10">
+          <div className="bg-gradient-to-br from-[#F0F9FF] via-white to-[#EEF2FF] text-[#10243B] rounded-2xl p-5 space-y-4 border border-sky-200 shadow-xs">
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#299DCC]">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#0284C7]">
                 Training Budget &amp; Guardrails
               </span>
               <h2 className="font-display text-lg font-bold mt-0.5">Estimated Job Cost</h2>
             </div>
 
-            <div className="rounded-xl bg-[#141418] border border-white/10 p-4 space-y-2 text-sm">
+            <div className="rounded-xl bg-white border border-sky-100 p-4 space-y-2 text-sm">
               <div className="flex items-center justify-between">
-                <span className="text-slate-300">Estimated Charge</span>
-                <span className="text-xl font-extrabold text-[#299DCC]">
+                <span className="text-slate-600">Estimated Charge</span>
+                <span className="text-xl font-extrabold text-[#0284C7]">
                   {estimatedCredits} credits
                 </span>
               </div>
-              <div className="flex items-center justify-between text-xs text-slate-300">
+              <div className="flex items-center justify-between text-xs text-slate-600">
                 <span>Demo Balance</span>
                 <span>{DEMO_LEARNER.creditsRemaining} credits left</span>
               </div>
-              <div className="flex items-center justify-between text-xs text-slate-300">
+              <div className="flex items-center justify-between text-xs text-slate-600">
                 <span>Est. Duration</span>
                 <span>{estDuration}</span>
               </div>
-              <div className="flex items-center justify-between text-xs text-slate-300">
+              <div className="flex items-center justify-between text-xs text-slate-600">
                 <span>Timeout Guard</span>
                 <span>{selectedModel.timeoutLabel}</span>
               </div>
             </div>
 
-            <div className="text-xs text-slate-300 space-y-1.5 leading-relaxed">
+            <div className="text-xs text-slate-600 space-y-1.5 leading-relaxed">
               <p>• Concurrent jobs cap: 1 active / 2 queued</p>
               <p>• Split: {split} • Image Size: {imageSize}px</p>
               <p>• Augmentation: {augmentation ? "Enabled" : "Off"}</p>
@@ -367,13 +367,13 @@ function ModelLabInner() {
 
             <Link
               href={monitorHref}
-              className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-[#299DCC] hover:bg-[#38B2E3] text-[#09090B] font-bold text-sm transition-colors"
+              className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-[#0284C7] hover:bg-[#0369A1] text-white font-bold text-sm transition-colors shadow-xs"
             >
               <Play className="w-4 h-4" aria-hidden="true" />
               Run training demo
             </Link>
 
-            <p className="text-[11px] text-center text-sky-200/80">
+            <p className="text-[11px] text-center text-slate-500">
               Prototype simulation — no backend or ML worker connected.
             </p>
           </div>

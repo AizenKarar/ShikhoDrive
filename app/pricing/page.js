@@ -103,65 +103,65 @@ export default function PricingPage() {
         </section>
 
         {/* Simulated Campus / Teacher Portal Preview */}
-        <section className="marble-glow text-white rounded-3xl p-6 sm:p-8 space-y-6 border border-white/10">
+        <section className="marble-glow text-[#10243B] rounded-3xl p-6 sm:p-8 space-y-6 border border-sky-200">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#299DCC]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0284C7]">
                 B2B Teacher &amp; Department Portal Preview (Simulated Data)
               </span>
-              <h2 className="text-xl sm:text-2xl font-bold mt-0.5">
+              <h2 className="text-xl sm:text-2xl font-bold mt-0.5 text-[#10243B]">
                 {CAMPUS_DASHBOARD_PREVIEW.university}
               </h2>
             </div>
-            <span className="text-xs px-3 py-1 rounded-full bg-white/10 text-sky-200 self-start">
+            <span className="text-xs px-3 py-1 rounded-full bg-white border border-sky-200 text-[#0369A1] font-semibold self-start">
               Sample Cohort Metrics
             </span>
           </div>
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <div className="rounded-2xl bg-[#17324D] p-4">
-              <p className="text-xs text-slate-300">Active Seats</p>
-              <p className="text-2xl font-extrabold text-white mt-1">
+            <div className="rounded-2xl bg-white border border-sky-100 p-4 shadow-2xs">
+              <p className="text-xs text-slate-500">Active Seats</p>
+              <p className="text-2xl font-extrabold text-[#10243B] mt-1">
                 {CAMPUS_DASHBOARD_PREVIEW.activeSeats}
               </p>
             </div>
-            <div className="rounded-2xl bg-[#17324D] p-4">
-              <p className="text-xs text-slate-300">Active Learners</p>
-              <p className="text-2xl font-extrabold text-[#299DCC] mt-1">
+            <div className="rounded-2xl bg-white border border-sky-100 p-4 shadow-2xs">
+              <p className="text-xs text-slate-500">Active Learners</p>
+              <p className="text-2xl font-extrabold text-[#0284C7] mt-1">
                 {CAMPUS_DASHBOARD_PREVIEW.activeLearners}
               </p>
             </div>
-            <div className="rounded-2xl bg-[#17324D] p-4">
-              <p className="text-xs text-slate-300">Monthly Model Runs</p>
-              <p className="text-2xl font-extrabold text-emerald-400 mt-1">
+            <div className="rounded-2xl bg-white border border-sky-100 p-4 shadow-2xs">
+              <p className="text-xs text-slate-500">Monthly Model Runs</p>
+              <p className="text-2xl font-extrabold text-emerald-600 mt-1">
                 {CAMPUS_DASHBOARD_PREVIEW.completedRunsThisMonth}
               </p>
             </div>
-            <div className="rounded-2xl bg-[#17324D] p-4">
-              <p className="text-xs text-slate-300">Pooled Credits Used</p>
-              <p className="text-2xl font-extrabold text-white mt-1">
+            <div className="rounded-2xl bg-white border border-sky-100 p-4 shadow-2xs">
+              <p className="text-xs text-slate-500">Pooled Credits Used</p>
+              <p className="text-2xl font-extrabold text-[#4F46E5] mt-1">
                 {CAMPUS_DASHBOARD_PREVIEW.poolCreditsUsed}
               </p>
             </div>
           </div>
 
-          <div className="overflow-x-auto bg-[#0B1929] rounded-2xl p-4 border border-white/10">
+          <div className="overflow-x-auto bg-white rounded-2xl p-4 border border-sky-100 shadow-2xs">
             <table className="w-full text-xs sm:text-sm text-left border-collapse">
               <thead>
-                <tr className="border-b border-white/10 text-slate-400 uppercase text-[11px]">
+                <tr className="border-b border-slate-200 text-slate-500 uppercase text-[11px]">
                   <th className="py-2.5 pr-4">Cohort / Class</th>
                   <th className="py-2.5 pr-4">Enrolled Students</th>
                   <th className="py-2.5 pr-4">Lab Completion (Sim)</th>
                   <th className="py-2.5">Avg Val Accuracy (Sim)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-white/10">
+              <tbody className="divide-y divide-slate-100">
                 {CAMPUS_DASHBOARD_PREVIEW.cohorts.map((cohort) => (
                   <tr key={cohort.name}>
-                    <td className="py-3 pr-4 font-semibold text-white">{cohort.name}</td>
-                    <td className="py-3 pr-4 text-slate-300">{cohort.students}</td>
-                    <td className="py-3 pr-4 text-[#299DCC] font-semibold">{cohort.completion}</td>
-                    <td className="py-3 text-emerald-400 font-semibold">{cohort.avgValAcc}</td>
+                    <td className="py-3 pr-4 font-semibold text-[#10243B]">{cohort.name}</td>
+                    <td className="py-3 pr-4 text-slate-600">{cohort.students}</td>
+                    <td className="py-3 pr-4 text-[#0284C7] font-semibold">{cohort.completion}</td>
+                    <td className="py-3 text-emerald-600 font-semibold">{cohort.avgValAcc}</td>
                   </tr>
                 ))}
               </tbody>

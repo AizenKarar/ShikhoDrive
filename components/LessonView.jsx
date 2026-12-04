@@ -89,15 +89,15 @@ export default function LessonView({ lesson }) {
       </div>
 
       {/* Visual Analogy Learning Card (Required by F4 step 2) */}
-      <section className="marble-glow text-white rounded-2xl p-6 border border-white/10">
-        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#299DCC] mb-2">
+      <section className="marble-glow text-[#10243B] rounded-2xl p-6 border border-sky-200">
+        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0284C7] mb-2">
           <Sparkles className="w-4 h-4" aria-hidden="true" />
           Visual Learning Card
         </div>
-        <h2 className="text-xl font-bold">
+        <h2 className="text-xl font-bold text-[#10243B]">
           {lang === "bn" ? lesson.visualAnalogy.headingBn : lesson.visualAnalogy.heading}
         </h2>
-        <p className="text-sm text-slate-200 mt-2 leading-relaxed max-w-3xl">
+        <p className="text-sm text-slate-600 mt-2 leading-relaxed max-w-3xl">
           {lang === "bn" ? lesson.visualAnalogy.bodyBn : lesson.visualAnalogy.body}
         </p>
 

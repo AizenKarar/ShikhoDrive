@@ -10,7 +10,7 @@ export default function CourseCard({ lesson }) {
       : "bg-indigo-50 text-indigo-800 border-indigo-200";
 
   return (
-    <article className="bg-white rounded-2xl border border-zinc-200 hover:border-[#09090B] transition-colors p-5 flex flex-col justify-between">
+    <article className="bg-white rounded-2xl border border-sky-100 hover:border-[#0284C7] transition-colors p-5 flex flex-col justify-between shadow-2xs">
       <div className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className={`text-xs font-semibold px-2.5 py-0.5 rounded-full border ${levelBadge}`}>
@@ -23,7 +23,7 @@ export default function CourseCard({ lesson }) {
         </div>
 
         <div>
-          <h3 className="font-display text-base font-bold text-[#09090B] leading-snug">{lesson.title}</h3>
+          <h3 className="font-display text-base font-bold text-[#10243B] leading-snug">{lesson.title}</h3>
           <p className="text-xs text-[#6F63C7] font-medium mt-0.5">{lesson.titleBn}</p>
         </div>
 
@@ -37,7 +37,7 @@ export default function CourseCard({ lesson }) {
         </span>
         <Link
           href={`/learn/${lesson.slug}`}
-          className="inline-flex items-center gap-1 text-sm font-semibold text-[#09090B] hover:text-[#299DCC] transition-colors"
+          className="inline-flex items-center gap-1 text-sm font-semibold text-[#0284C7] hover:text-[#0369A1] transition-colors"
         >
           Open Lesson
           <ArrowRight className="w-4 h-4" aria-hidden="true" />

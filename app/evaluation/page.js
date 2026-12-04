@@ -4,17 +4,16 @@ import { Suspense, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import AppShell from "@/components/AppShell";
+import ModelDiagnosisAssistant from "@/components/ModelDiagnosisAssistant";
 import { TrainingCurveChart, ConfusionMatrixTable } from "@/components/MetricsPanel";
 import { MODEL_VERSIONS, UNSEEN_TEST_SAMPLES } from "@/data/trainingRuns";
 import { formatPercent } from "@/lib/formatters";
 import {
   CheckCircle2,
   XCircle,
-  Sparkles,
   ArrowRight,
   BookmarkCheck,
   MessageSquareText,
-  FlaskConical,
   Image as ImageIcon,
 } from "lucide-react";
 
@@ -105,51 +104,24 @@ function EvaluationInner() {
         </div>
       </section>
 
-      {/* Evidence-Based Model Analyzer */}
-      <section className="marble-glow text-white rounded-2xl p-6 space-y-4 border border-white/10">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#299DCC]">
-            <Sparkles className="w-4 h-4" aria-hidden="true" />
-            Model Analyzer (Evidence-Grounded Explanation — Simulated)
-          </span>
-          <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-sky-200">
-            Not a generic LLM wrapper
-          </span>
-        </div>
-
-        <h2 className="text-xl font-bold">{current.analyzer.headline}</h2>
-        <p className="text-sm text-slate-200 leading-relaxed">{current.analyzer.summary}</p>
-
-        <ul className="space-y-1.5 text-xs sm:text-sm text-sky-100">
-          {current.analyzer.evidenceBullets.map((b) => (
-            <li key={b} className="flex items-start gap-2">
-              <span className="text-[#299DCC] font-bold">•</span>
-              <span>{b}</span>
-            </li>
-          ))}
-        </ul>
-
-        <div className="rounded-xl bg-[#10243B] border border-[#299DCC]/40 p-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="text-xs sm:text-sm">
-            <span className="font-bold text-[#299DCC] block mb-0.5">Recommended Next Experiment:</span>
-            <span className="text-slate-200">{current.analyzer.recommendation}</span>
+      {/* 6-Step AI-Powered Model Diagnosis & Learning Assistant */}
+      <section className="space-y-3">
+        <ModelDiagnosisAssistant
+          onSelectVersion={setVersionKey}
+          showEvaluationLink={false}
+        />
+        <div className="flex flex-wrap items-center justify-between gap-3 bg-white rounded-2xl border border-slate-200 px-5 py-3.5">
+          <div className="text-xs sm:text-sm text-slate-600">
+            <strong className="text-[#10243B]">Active View ({versionKey.toUpperCase()}):</strong>{" "}
+            {current.analyzer.headline}
           </div>
-          <div className="flex flex-wrap gap-2.5 shrink-0">
-            <Link
-              href="/lab"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#299DCC] hover:bg-[#1D7FA8] text-[#0B1929] text-xs font-bold"
-            >
-              <FlaskConical className="w-3.5 h-3.5" aria-hidden="true" />
-              Improve &amp; Re-run
-            </Link>
-            <Link
-              href="/tutor"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#6F63C7] hover:bg-[#5A4EB3] text-white text-xs font-bold"
-            >
-              <MessageSquareText className="w-3.5 h-3.5" aria-hidden="true" />
-              Ask Tutor Preview
-            </Link>
-          </div>
+          <Link
+            href="/tutor"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#6F63C7] hover:bg-[#5A4EB3] text-white text-xs font-bold shrink-0"
+          >
+            <MessageSquareText className="w-3.5 h-3.5" aria-hidden="true" />
+            Ask Tutor Preview
+          </Link>
         </div>
       </section>
 

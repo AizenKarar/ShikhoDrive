@@ -70,7 +70,7 @@ export default function KitDetailClient({ project }) {
 
       {/* Top Project Overview */}
       <section className="bg-white rounded-2xl border border-zinc-200 p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-        <div className="lg:col-span-5 bg-[#09090B] rounded-2xl p-3">
+        <div className="lg:col-span-5 bg-sky-50/80 border border-sky-200 rounded-2xl p-3">
           <Image
             src={project.image}
             alt={project.title}
@@ -122,14 +122,14 @@ export default function KitDetailClient({ project }) {
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <a
               href="#build-guide"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#09090B] hover:bg-zinc-800 text-white text-sm font-bold transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#10243B] hover:bg-[#17324D] text-white text-sm font-bold transition-colors"
             >
               <Wrench className="w-4 h-4 text-[#299DCC]" aria-hidden="true" />
               Start Step-by-Step Build Guide
             </a>
             <Link
               href="/lab"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#299DCC] hover:bg-[#38B2E3] text-[#09090B] text-sm font-bold transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#0284C7] hover:bg-[#0369A1] text-white text-sm font-bold transition-colors"
             >
               <FlaskConical className="w-4 h-4" aria-hidden="true" />
               Train Model in Lab
